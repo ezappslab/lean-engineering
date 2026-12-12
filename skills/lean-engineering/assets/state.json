@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "task": "",
+  "task_id": "",
+  "mode": null,
+  "stage": "discovery",
+  "status": "in_progress",
+  "approvals": {
+    "architecture": null,
+    "plan": null,
+    "plan_architecture": null,
+    "direct_authorized": false
+  },
+  "git": {
+    "commit_authorized": false,
+    "baseline_head": null,
+    "baseline_status": null,
+    "last_checkpoint_commit": null
+  },
+  "verified_changes": [],
+  "current_change": null,
+  "phase": null,
+  "changed_paths": [],
+  "checks": [],
+  "failure_attempts": {},
+  "retry_extensions": {},
+  "final_checks": [],
+  "pending_decision": null,
+  "blocker": null
+}
